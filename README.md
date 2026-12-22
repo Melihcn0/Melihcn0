@@ -3,11 +3,11 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" /><br>
 </div>
 
 <div align="left">
@@ -47,28 +47,25 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" /><br>
 </div>
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/ahmetrasimbeyhan/" target="_blank">
+  <a href="https://www.linkedin.com/in/melihcan-kaya/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://medium.com/@ahmetrasimbayhan" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="52" height="40" alt="medium logo"  />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" /><br>
 </div>
 
 <p align="left">Web ve sistem tarafında uçtan uca çalışan full-stack bir geliştiriciyim.</p>
@@ -76,11 +73,11 @@
 <p align="left">Ağırlıklı olarak <b>.NET</b> ve <b>Java</b> ile geliştirme yapıyorum.<br><br>CRUD'un ötesinde, gerçek bir ihtiyaca cevap veren yazılımlar üretmeye çalışıyorum.<br><br>Temiz mimari ve okunabilir kod benim için vazgeçilmez.<br><br>Gerçek kullanıcıya hizmet eden, canlıya çıkabilir sistemler kuruyorum.<br><br>Öğrenmeyi bırakmadan, sürekli yeni bir şeyler yayına alıyorum.</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" width="100%" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=a855f7" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=3b82f6" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=47d7ac" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ffc371" /><br>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=ff5f6d" /><br>
 </div>
 
 <div align="center">

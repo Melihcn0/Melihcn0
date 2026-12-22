@@ -1,5 +1,5 @@
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:E1181F,50:F5F5F5,100:E1181F"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:E1181F,100:6E0B10"  />
 </div>
 
 ###
@@ -58,10 +58,6 @@
 
 ###
 
-<p align="left">I am a general purpose software developer, working full-stack in areas such as Desktop, Web, Data, Game development.</p>
-
-###
-
 <p align="left">Web ve sistem tarafında uçtan uca işler çıkaran bir geliştiriciyim.</p>
 
 <p align="left">Günlük işlerimde en çok <b>.NET</b> ve <b>Java</b> kullanıyorum.<br><br>Kod yazmaya başlamadan önce problemin amacını düşünürüm, sözdizimini sonra.<br><br>Sade ama sağlam bir mimari kurmak benim için önceliklidir.<br><br>Canlıya çıkabilen, gerçekten kullanılan sistemler geliştiriyorum.<br><br>Öğrenmek bitmeyen bir süreç; ben de sürekli yeni şeyler deniyorum.</p>
@@ -69,7 +65,7 @@
 ###
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:E1181F,50:F5F5F5,100:E1181F"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:E1181F,100:6E0B10"  />
 </div>
 
 ###

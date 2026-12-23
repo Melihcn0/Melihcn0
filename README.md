@@ -60,7 +60,7 @@
 
 <p align="left">Web ve sistem tarafında, mimari odaklı uçtan uca işler çıkaran bir full-stack geliştiriciyim.</p>
 
-<p align="left">Günlük işlerimde en çok <b>.NET</b> ve <b>Java</b> kullanıyorum.<br><br>Kod yazmaya başlamadan önce problemin amacını düşünürüm, sözdizimini sonra.<br><br>Sade ama sağlam bir mimari kurmak benim için önceliklidir.<br><br>Canlıya çıkabilen, gerçekten kullanılan sistemler geliştiriyorum.<br><br>Öğrenmek bitmeyen bir süreç; ben de sürekli yeni şeyler deniyorum.</p>
+<p align="left">Günlük geliştirmede ağırlıklı olarak <b>.NET</b> ve <b>React / Next.js</b> kullanıyorum.<br><br>Koda geçmeden önce problemi anlamaya, sözdiziminden önce mimariye odaklanırım.<br><br>Sade, sürdürülebilir ve canlıda çalışan sistemler üretmek önceliğim.<br><br>Öğrenmeyi ve yeni araçlar denemeyi işin doğal bir parçası olarak görüyorum.</p>
 
 ###
 

@@ -58,7 +58,7 @@
 
 ###
 
-<p align="left">Web ve sistem tarafında uçtan uca işler çıkaran bir geliştiriciyim.</p>
+<p align="left">Web ve sistem tarafında, mimari odaklı uçtan uca işler çıkaran bir full-stack geliştiriciyim.</p>
 
 <p align="left">Günlük işlerimde en çok <b>.NET</b> ve <b>Java</b> kullanıyorum.<br><br>Kod yazmaya başlamadan önce problemin amacını düşünürüm, sözdizimini sonra.<br><br>Sade ama sağlam bir mimari kurmak benim için önceliklidir.<br><br>Canlıya çıkabilen, gerçekten kullanılan sistemler geliştiriyorum.<br><br>Öğrenmek bitmeyen bir süreç; ben de sürekli yeni şeyler deniyorum.</p>
 
